@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none" role="img" aria-labelledby="heroTitleDark heroDescDark">
+  <title id="heroTitleDark">GenGu (@gengu312) — Developer · AI Agent &amp; Full-Stack Tinkerer</title>
+  <desc id="heroDescDark">喜欢把工作流里的痛点，亲手写成趁手的小工具。01 AGENT &amp; MCP / 02 FULL-STACK WEB / 03 VISION &amp; EDGE / 04 EVERYDAY CRAFT</desc>
+
+  <defs>
+    <pattern id="archGridDark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#f3f1eb" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+
+    <radialGradient id="glowOrangeDark" cx="84%" cy="16%" r="52%">
+      <stop offset="0%" stop-color="#ff4f17" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#ff4f17" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#090a0d" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowEmeraldDark" cx="14%" cy="92%" r="44%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090a0d" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="cardSurfaceDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13161d"/>
+      <stop offset="100%" stop-color="#0d0f14"/>
+    </linearGradient>
+
+    <linearGradient id="accentRuleDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff4f17"/>
+      <stop offset="100%" stop-color="#ff7849"/>
+    </linearGradient>
+
+    <clipPath id="frameClipDark">
+      <rect x="1" y="1" width="1198" height="418" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClipDark)">
+    <!-- Obsidian Canvas & Architectural Grid -->
+    <rect x="0" y="0" width="1200" height="420" fill="#090a0d"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#archGridDark)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#glowOrangeDark)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#glowEmeraldDark)"/>
+
+    <!-- Top & Bottom Structural Hairlines -->
+    <line x1="36" y1="74" x2="1164" y2="74" stroke="#f3f1eb" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="36" y1="292" x2="1164" y2="292" stroke="#f3f1eb" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- Corner Crosshair Markers -->
+    <g stroke="#767c8c" stroke-opacity="0.65" stroke-width="1.2">
+      <path d="M 19.5 24 H 28.5 M 24 19.5 V 28.5"/>
+      <path d="M 1171.5 24 H 1180.5 M 1176 19.5 V 28.5"/>
+      <path d="M 19.5 396 H 28.5 M 24 391.5 V 400.5"/>
+      <path d="M 1171.5 396 H 1180.5 M 1176 391.5 V 400.5"/>
+      <!-- Mid-frame alignment ticks -->
+      <path d="M 31.5 74 H 40.5 M 36 69.5 V 78.5"/>
+      <path d="M 1159.5 74 H 1168.5 M 1164 69.5 V 78.5"/>
+      <path d="M 31.5 292 H 40.5 M 36 287.5 V 296.5"/>
+      <path d="M 1159.5 292 H 1168.5 M 1164 287.5 V 296.5"/>
+    </g>
+
+    <!-- ================= TOP STATUS BAR ================= -->
+    <rect x="44" y="28" width="368" height="32" rx="16" fill="#101217" stroke="#f3f1eb" stroke-opacity="0.12" stroke-width="1"/>
+    <circle cx="62" cy="44" r="4" fill="#10b981">
+      <animate attributeName="r" values="4;9.5;4" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0.55;0;0.55" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="62" cy="44" r="4" fill="#10b981"/>
+    <text x="77" y="48" fill="#f3f1eb" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.7">BUILDING TOOLS &amp; SMALL EXPERIMENTS</text>
+
+    <text x="434" y="48" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.1">EDITORIAL GEEK // LOCAL-FIRST</text>
+
+    <!-- Domain Pill -->
+    <rect x="944" y="28" width="212" height="32" rx="8" fill="#161921" stroke="#ff4f17" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="958" y="40" width="8" height="8" rx="2" fill="#ff4f17"/>
+    <text x="975" y="48" fill="#f3f1eb" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.3">gengu312.github.io ↗</text>
+
+    <!-- ================= MAIN EDITORIAL HERO ================= -->
+    <!-- Eyebrow -->
+    <rect x="44" y="101" width="20" height="2" fill="#ff4f17"/>
+    <text x="72" y="106" fill="#ff4f17" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8">MANIFESTO // PROFILE INDEX</text>
+
+    <!-- Title + Handle -->
+    <text x="44" y="158" fill="#f3f1eb" font-family="'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="46" font-weight="800" letter-spacing="-1">GenGu</text>
+    <rect x="208" y="126" width="136" height="32" rx="7" fill="#ff4f17" fill-opacity="0.14" stroke="#ff4f17" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="276" y="147" text-anchor="middle" fill="#ff4f17" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="600">@gengu312</text>
+
+    <!-- Positioning Subtitle -->
+    <text x="44" y="191" fill="#b5b9c4" font-family="'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="500" letter-spacing="0.1">Developer · AI Agent &amp; Full-Stack Tinkerer</text>
+
+    <!-- Core Philosophy Block -->
+    <rect x="44" y="213" width="3.5" height="52" rx="1.75" fill="url(#accentRuleDark)"/>
+    <text x="60" y="237" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" letter-spacing="0.2">喜欢把工作流里的痛点，亲手写成趁手的小工具。</text>
+    <text x="60" y="261" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.4">Python · TypeScript · Java   //   MCP Bridges · Self-Hosted Web · Edge Vision</text>
+
+    <!-- Right Blueprint Schematic Card -->
+    <g>
+      <rect x="836" y="94" width="320" height="178" rx="12" fill="url(#cardSurfaceDark)" stroke="#f3f1eb" stroke-opacity="0.1" stroke-width="1"/>
+      <line x1="836" y1="126" x2="1156" y2="126" stroke="#f3f1eb" stroke-opacity="0.07" stroke-width="1"/>
+      <text x="854" y="114" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">SCHEMATIC // CRAFT LOOP</text>
+      <text x="1138" y="114" text-anchor="end" fill="#10b981" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">ONLINE</text>
+
+      <!-- Connecting Vector Paths -->
+      <path d="M 896 164 L 996 150 L 1094 178 L 986 226 Z" fill="none" stroke="#f3f1eb" stroke-opacity="0.12" stroke-width="1.2" stroke-dasharray="4 4"/>
+      <path d="M 896 164 L 996 150 L 986 226" fill="none" stroke="#ff4f17" stroke-opacity="0.55" stroke-width="1.4"/>
+      <path d="M 996 150 L 1094 178 L 986 226" fill="none" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2"/>
+
+      <!-- Node 1: Pain Point -->
+      <circle cx="896" cy="164" r="5" fill="#161921" stroke="#b5b9c4" stroke-width="1.5"/>
+      <text x="896" y="184" text-anchor="middle" fill="#b5b9c4" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9.5">PAIN_POINT</text>
+
+      <!-- Node 2: Agent & MCP (Active Pulse) -->
+      <circle cx="996" cy="150" r="6" fill="#ff4f17" fill-opacity="0.25">
+        <animate attributeName="r" values="6;13;6" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="0.4;0;0.4" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="996" cy="150" r="5" fill="#ff4f17"/>
+      <text x="996" y="139" text-anchor="middle" fill="#ff4f17" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="600">AGENT_MCP</text>
+
+      <!-- Node 3: Edge & Web -->
+      <circle cx="1094" cy="178" r="5" fill="#10b981"/>
+      <text x="1094" y="198" text-anchor="middle" fill="#10b981" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="600">WEB_EDGE</text>
+
+      <!-- Node 4: Handy Tool -->
+      <rect x="980" y="220" width="12" height="12" rx="3" fill="#f3f1eb"/>
+      <text x="986" y="248" text-anchor="middle" fill="#f3f1eb" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="600">HANDY_TOOL</text>
+
+      <text x="854" y="260" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9.5">SYS.MODE = HUMAN_IN_THE_LOOP</text>
+    </g>
+
+    <!-- ================= 4 FOCUS QUADRANT CARDS ================= -->
+    <!-- Quadrant 01 -->
+    <g>
+      <rect x="44" y="308" width="266" height="86" rx="10" fill="#101217" stroke="#f3f1eb" stroke-opacity="0.1" stroke-width="1"/>
+      <rect x="44" y="308" width="266" height="2" fill="#ff4f17" fill-opacity="0.85"/>
+      <text x="60" y="331" fill="#ff4f17" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">01 AGENT &amp; MCP</text>
+      <text x="294" y="330" text-anchor="end" fill="#767c8c" font-family="'JetBrains Mono', monospace" font-size="12">+</text>
+      <text x="60" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">人机协同与工作流</text>
+      <text x="60" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">UU-Bridge · Quota · Skills</text>
+    </g>
+
+    <!-- Quadrant 02 -->
+    <g>
+      <rect x="326" y="308" width="266" height="86" rx="10" fill="#101217" stroke="#f3f1eb" stroke-opacity="0.1" stroke-width="1"/>
+      <rect x="326" y="308" width="266" height="2" fill="#ff4f17" fill-opacity="0.55"/>
+      <text x="342" y="331" fill="#ff4f17" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">02 FULL-STACK WEB</text>
+      <text x="576" y="330" text-anchor="end" fill="#767c8c" font-family="'JetBrains Mono', monospace" font-size="12">+</text>
+      <text x="342" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">全栈与自托管应用</text>
+      <text x="342" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">FastAPI · Spring · Astro/React</text>
+    </g>
+
+    <!-- Quadrant 03 -->
+    <g>
+      <rect x="608" y="308" width="266" height="86" rx="10" fill="#101217" stroke="#f3f1eb" stroke-opacity="0.1" stroke-width="1"/>
+      <rect x="608" y="308" width="266" height="2" fill="#10b981" fill-opacity="0.85"/>
+      <text x="624" y="331" fill="#10b981" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">03 VISION &amp; EDGE</text>
+      <text x="858" y="330" text-anchor="end" fill="#767c8c" font-family="'JetBrains Mono', monospace" font-size="12">+</text>
+      <text x="624" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">视觉与板端硬件实验</text>
+      <text x="624" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">YOLO+ReID · RV1126B · WebGL</text>
+    </g>
+
+    <!-- Quadrant 04 -->
+    <g>
+      <rect x="890" y="308" width="266" height="86" rx="10" fill="#101217" stroke="#f3f1eb" stroke-opacity="0.1" stroke-width="1"/>
+      <rect x="890" y="308" width="266" height="2" fill="#10b981" fill-opacity="0.55"/>
+      <text x="906" y="331" fill="#10b981" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">04 EVERYDAY CRAFT</text>
+      <text x="1140" y="330" text-anchor="end" fill="#767c8c" font-family="'JetBrains Mono', monospace" font-size="12">+</text>
+      <text x="906" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">跨端与桌面效率小品</text>
+      <text x="906" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">HarmonyOS · RN · IDEA Plugin</text>
+    </g>
+  </g>
+
+  <!-- Outer Precision Border -->
+  <rect x="1" y="1" width="1198" height="418" rx="16" stroke="#f3f1eb" stroke-opacity="0.14" stroke-width="1.5"/>
+</svg>
