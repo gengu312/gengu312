@@ -17,7 +17,7 @@
     <rect x="36" y="21" width="14" height="2" fill="#dc3b08"/>
     <text x="58" y="26" fill="#dc3b08" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">TELEMETRY // GITHUB ACTIVITY &amp; CODEBASE MIX</text>
     <circle cx="956" cy="22" r="3.5" fill="#047857"/>
-    <text x="1164" y="26" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">AUTO-SYNC · 2026-12-06 UTC</text>
+    <text x="1164" y="26" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">AUTO-SYNC · 2026-12-07 UTC</text>
 
     <!-- Left Card: Activity Metrics & 52-Week Cadence -->
     <g>
@@ -25,13 +25,13 @@
 
       <!-- 4 Tabular KPI Columns -->
       <text x="54" y="86" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10" letter-spacing="0.8">YEARLY CONTRIBS</text>
-      <text x="54" y="114" fill="#dc3b08" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="24" font-weight="800">3,081</text>
+      <text x="54" y="114" fill="#dc3b08" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="24" font-weight="800">3,035</text>
 
       <text x="206" y="86" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10" letter-spacing="0.8">ACTIVE DAYS (1Y)</text>
-      <text x="206" y="114" fill="#121316" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="24" font-weight="800">258</text>
+      <text x="206" y="114" fill="#121316" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="24" font-weight="800">259</text>
 
       <text x="358" y="86" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10" letter-spacing="0.8">PUBLIC REPOS</text>
-      <text x="358" y="114" fill="#121316" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="24" font-weight="800">37</text>
+      <text x="358" y="114" fill="#121316" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="24" font-weight="800">38</text>
 
       <text x="484" y="86" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10" letter-spacing="0.8">SINCE</text>
       <text x="484" y="114" fill="#047857" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="24" font-weight="800">2020</text>
@@ -98,21 +98,21 @@
     <g>
       <rect x="616" y="62" width="548" height="176" rx="10" fill="#fbf9f5" stroke="#121316" stroke-opacity="0.12" stroke-width="1"/>
       <text x="638" y="86" fill="#393d46" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6">CORE LANGUAGE MIX · ORIGINAL PUBLIC REPOS</text>
-      <text x="1146" y="86" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10.5">29 SOURCES</text>
+      <text x="1146" y="86" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10.5">30 SOURCES</text>
 
-      <rect x="638.0" y="98" width="204.2" height="12" rx="3" fill="#ff4f17"/>
-      <rect x="844.2" y="98" width="96.0" height="12" rx="3" fill="#f59e0b"/>
-      <rect x="942.2" y="98" width="88.9" height="12" rx="3" fill="#10b981"/>
-      <rect x="1033.1" y="98" width="47.8" height="12" rx="3" fill="#14b8a6"/>
-      <rect x="1082.9" y="98" width="35.6" height="12" rx="3" fill="#3b82f6"/>
-      <rect x="1120.5" y="98" width="23.5" height="12" rx="3" fill="#8b5cf6"/>
+      <rect x="638.0" y="98" width="195.6" height="12" rx="3" fill="#ff4f17"/>
+      <rect x="835.6" y="98" width="114.8" height="12" rx="3" fill="#f59e0b"/>
+      <rect x="952.4" y="98" width="84.9" height="12" rx="3" fill="#10b981"/>
+      <rect x="1039.3" y="98" width="45.2" height="12" rx="3" fill="#14b8a6"/>
+      <rect x="1086.5" y="98" width="33.6" height="12" rx="3" fill="#3b82f6"/>
+      <rect x="1122.1" y="98" width="21.9" height="12" rx="3" fill="#8b5cf6"/>
 
-      <rect x="638" y="131" width="10" height="10" rx="2.5" fill="#ff4f17"/><text x="656" y="140" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">TypeScript</text><text x="880" y="140" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">40.6%</text>
-      <rect x="896" y="131" width="10" height="10" rx="2.5" fill="#f59e0b"/><text x="914" y="140" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">JavaScript</text><text x="1138" y="140" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">19.3%</text>
-      <rect x="638" y="163" width="10" height="10" rx="2.5" fill="#10b981"/><text x="656" y="172" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Python</text><text x="880" y="172" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">17.9%</text>
-      <rect x="896" y="163" width="10" height="10" rx="2.5" fill="#14b8a6"/><text x="914" y="172" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Vue</text><text x="1138" y="172" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">9.8%</text>
-      <rect x="638" y="195" width="10" height="10" rx="2.5" fill="#3b82f6"/><text x="656" y="204" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Java</text><text x="880" y="204" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">7.4%</text>
-      <rect x="896" y="195" width="10" height="10" rx="2.5" fill="#8b5cf6"/><text x="914" y="204" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">C++</text><text x="1138" y="204" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">5.0%</text>
+      <rect x="638" y="131" width="10" height="10" rx="2.5" fill="#ff4f17"/><text x="656" y="140" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">TypeScript</text><text x="880" y="140" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">38.9%</text>
+      <rect x="896" y="131" width="10" height="10" rx="2.5" fill="#f59e0b"/><text x="914" y="140" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">JavaScript</text><text x="1138" y="140" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">23.0%</text>
+      <rect x="638" y="163" width="10" height="10" rx="2.5" fill="#10b981"/><text x="656" y="172" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Python</text><text x="880" y="172" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">17.1%</text>
+      <rect x="896" y="163" width="10" height="10" rx="2.5" fill="#14b8a6"/><text x="914" y="172" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Vue</text><text x="1138" y="172" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">9.3%</text>
+      <rect x="638" y="195" width="10" height="10" rx="2.5" fill="#3b82f6"/><text x="656" y="204" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Java</text><text x="880" y="204" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">7.0%</text>
+      <rect x="896" y="195" width="10" height="10" rx="2.5" fill="#8b5cf6"/><text x="914" y="204" fill="#121316" font-family="'Bricolage Grotesque', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">C++</text><text x="1138" y="204" text-anchor="end" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12" font-weight="600">4.7%</text>
 
       <line x1="638" y1="214" x2="1146" y2="214" stroke="#121316" stroke-opacity="0.12" stroke-width="1"/>
       <text x="638" y="229" fill="#686d78" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10">STACK FOCUS: AGENT &amp; MCP · FULL-STACK WEB · EDGE &amp; VISION</text>
