@@ -4,7 +4,7 @@
 
 AI Agent Engineer & Forward Deployed Engineering (FDE) practitioner based in **Ningbo, China** (`@gengu312`).
 
-I currently work on frontline AI Agent deployment for manufacturing and foreign trade operations at **NOXDI (宁波夕昱科技)** — focusing on deterministic engineering harnesses, fail-closed write boundaries, and local-first tools that operate reliably in real workflows.
+I work on frontline AI Agent deployment for manufacturing and foreign trade workflows — focusing on deterministic engineering harnesses, fail-closed write boundaries, and local-first tools that operate reliably in real operations.
 
 ### Focus & Open to Collaborations
 

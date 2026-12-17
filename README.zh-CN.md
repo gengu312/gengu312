@@ -4,7 +4,7 @@
 
 常驻**中国·宁波**的 AI Agent 工程与一线落地实践者（FDE，`@gengu312`）。
 
-目前在**宁波夕昱科技（NOXDI）**从事一线制造与外贸方向的 AI Agent 落地工程，长期专注确定性 Harness 护栏、代码级 Fail-Closed 审批边界与本地优先（Local-First）工具开发，致力于把 AI 系统稳妥推进到真实业务交付中。
+专注制造与外贸等真实业务场景的 AI Agent 一线落地，长期实践确定性 Harness 护栏、代码级 Fail-Closed 审批边界与本地优先（Local-First）工具开发，致力于把 AI 系统稳妥推进到真实交付中。
 
 ### 工程方向与开放合作
 
