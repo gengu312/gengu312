@@ -1,6 +1,6 @@
 [English](./README.md) · [简体中文](./README.zh-CN.md)
 
-# 郭子恒 · Ethan Guo
+# Ziheng Guo · Ethan
 
 常驻**中国·宁波**的 AI Agent 工程与一线落地实践者（FDE，`@gengu312`）。
 

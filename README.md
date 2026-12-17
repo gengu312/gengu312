@@ -1,6 +1,6 @@
 [English](./README.md) · [简体中文](./README.zh-CN.md)
 
-# Ethan Guo · 郭子恒
+# Ziheng Guo · Ethan
 
 AI Agent Engineer & Forward Deployed Engineering (FDE) practitioner based in **Ningbo, China** (`@gengu312`).
 
