@@ -4,14 +4,14 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="GenGu (@gengu312) — Developer · AI Agent & Full-Stack Tinkerer" src="./assets/hero-light.svg" width="100%" />
+    <img alt="GenGu (@gengu312) — AI Agent & Harness Engineer · Local-First Builder" src="./assets/hero-light.svg" width="100%" />
   </picture>
 </a>
 
 <br />
 
 <a href="https://gengu312.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=3200&pause=1400&color=FF4F17&center=true&vCenter=true&width=760&height=30&lines=01+%2F%2F+AI+Agent+Collaborators+%C2%B7+MCP+Bridges+%C2%B7+Workflow+Skills;02+%2F%2F+Full-Stack+Web+Apps+%C2%B7+Python+%2F+TypeScript+%2F+Java;03+%2F%2F+Multi-Cam+Vision+ReID+%C2%B7+RV1126B+Edge+Linux+%C2%B7+WebGL+3D;04+%2F%2F+Turning+Workflow+Pain+Points+into+Handy+Local-First+Tools" alt="Typing Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=3200&pause=1400&color=FF4F17&center=true&vCenter=true&width=760&height=30&lines=01+%2F%2F+AI+Agent+Harness+%C2%B7+Verification+Skills+%C2%B7+Local-First+OS;02+%2F%2F+On-Device+macOS+MLX+ASR+%C2%B7+MCP+Bridges+%C2%B7+Quota+Tooling;03+%2F%2F+Full-Stack+Web+%C2%B7+Multi-Cam+Vision+ReID+%C2%B7+RV1126B+Edge+Linux;04+%2F%2F+Turning+Workflow+Friction+into+Handy+Local-First+Tools" alt="Typing Subtitle" />
 </a>
 
 <p align="center">
@@ -20,6 +20,9 @@
   </a>&nbsp;
   <a href="https://gengu312.github.io/?mode=deck">
     <img src="https://img.shields.io/badge/KEYNOTE_DECK-Fullscreen_Slides-10B981?style=flat-square&labelColor=101217" alt="Fullscreen Deck Mode" />
+  </a>&nbsp;
+  <a href="https://x.com/gengu_312">
+    <img src="https://img.shields.io/badge/X-%40gengu__312-0F172A?style=flat-square&logo=x&logoColor=FFFFFF&labelColor=101217" alt="X (@gengu_312)" />
   </a>&nbsp;
   <a href="mailto:gzh31266@gmail.com">
     <img src="https://img.shields.io/badge/CONTACT-gzh31266%40gmail.com-475569?style=flat-square&labelColor=101217" alt="Email Contact" />
@@ -38,16 +41,18 @@
 
 ### `01 // ABOUT & MANIFESTO`
 
-Building daily with **Python**, **TypeScript**, and **Java** — crafting human-in-the-loop AI Agent tools, MCP bridges, and full-stack web apps, while prototyping multi-camera computer vision, embedded ARM Linux boards, and native mobile experiences.
+AI Agent & Harness Engineer shipping daily with **Python**, **TypeScript**, **Swift**, and **Java** — focused on **local-first Agent workflows**, **verification & engineering harness skills**, **MCP bridges**, and **Apple Silicon on-device multimodal tools**, alongside full-stack web apps, multi-camera vision, and edge Linux prototypes.
 
 ```yaml
 # $ whoami --spec
 profile:
   name: "GenGu (@gengu312)"
-  focus: ["AI Agent & MCP Tooling", "Full-Stack Web", "Edge Vision & 3D", "Everyday Utilities"]
+  x_handle: "@gengu_312 (https://x.com/gengu_312)"
+  location: "Ningbo, China"
+  focus: ["AI Agent Harness & Skills", "Local-First Context OS", "On-Device macOS / MLX", "MCP Bridges & Full-Stack"]
   principles:
-    - "Spot a workflow friction point -> ship a clean script, plugin, or micro-service to fix it"
-    - "Prefer local-first, minimal-dependency, self-hostable implementations"
+    - "Spot a workflow friction point -> ship a clean local-first CLI, skill, or native utility to eliminate it"
+    - "File over App · Executable verification first · Human-in-the-loop by default"
   interactive_portal: "https://gengu312.github.io  # Press / for terminal, ⌘K for command palette, D for slide deck"
 ```
 
@@ -55,40 +60,49 @@ profile:
 
 ### `02 // SELECTED WORKS`
 
-#### `A · AI Agent & MCP Collaboration`
+#### `A · AI Agent Harness, Skills & Local-First OS`
 
 | Repository | Focus & Problem Solved | Stack |
 | :--- | :--- | :--- |
-| [**`uu-bridge`**](https://github.com/gengu312/uu-bridge) | Local-only UU Remote browser controller bridge & MCP Server for human-in-the-loop AI Agent remote control with instant human takeover | `JavaScript` `MCP Server` `Browser Bridge` |
-| [**`uu-mac-paste`**](https://github.com/gengu312/uu-mac-paste) | Lightweight AutoHotkey v2 remap fixing `Ctrl+V` paste workflows in Windows-to-macOS NetEase UU Remote sessions | `AutoHotkey v2` `Cross-OS` |
-| [**`openchamber-cpa-quota`**](https://github.com/gengu312/openchamber-cpa-quota) | OpenChamber extension for CPA-compatible quota APIs, multi-account status cards, and guarded Codex reset workflows | `JavaScript` `Agent Extension` |
-| [**`openclaw-quickconfig`**](https://github.com/gengu312/openclaw-quickconfig) | Visual local model switcher & fallback-chain manager for OpenClaw (paired with [`openclaw-status-dashboard`](https://github.com/gengu312/openclaw-status-dashboard)) | `JavaScript` `TypeScript` `Web UI` |
-| [**`buy-research`**](https://github.com/gengu312/buy-research) | Chinese pre-purchase research Agent Skill: verify real specs, compare net checkout prices, and decide whether to buy now or wait | `Agent Skill` `Decision Workflow` |
-| [**`wheel-radar`**](https://github.com/gengu312/wheel-radar) | AI-powered tool & open-source library finder for indie builders and knowledge workers before reinventing the wheel | `Next.js` `TypeScript` `AI SDK` |
+| [**`lifeos-starter`**](https://github.com/gengu312/lifeos-starter) | Local-first, zero-lock-in **Personal Context OS** in plain Markdown (Telos + Karpathy LLM Wiki + Exocortex + half-hour Bootstrap Skill) | `Markdown` `Python` `Agent OS` |
+| [**`stashzero`**](https://github.com/gengu312/stashzero) | Cross-platform bookmark **Inbox Zero** CLI & Agent Skill: 10 connectors, multimodal extraction, hard verification gate & Obsidian / Markdown / Notion sinks | `Python` `CLI` `Agent Skill` |
+| [**`l2-verifier`**](https://github.com/gengu312/l2-verifier) | Tiered independent verification Agent Skill (L1/L2/L3): executable-first checks, browser fuzz + heterogeneous high-risk diff review & 2-round fuse | `Agent Skill` `Harness` `QA` |
+| [**`poteto-delusional`**](https://github.com/gengu312/poteto-delusional) | Explicit high-leverage engineering diagnostic & prompt-elevation Skill with 4-mode routing, evidence discipline & anti-reward-hacking guardrails | `Agent Skill` `Harness` `Prompting` |
+| [**`workflow-replay-skills`**](https://github.com/gengu312/workflow-replay-skills) | Two offline Agent Skills turning screen recordings into regression test cases and transcripts into traceable interactive meeting decision maps | `Python` `HTML` `Agent Skill` |
+| [**`video-director`**](https://github.com/gengu312/video-director) | AI video production Agent Skill (`product-video`) with shot planning, FFmpeg / Remotion render checks & local experience memory | `Python` `Remotion` `FFmpeg` |
+| [**`buy-research`**](https://github.com/gengu312/buy-research) | Chinese pre-purchase research Agent Skill: verify real specs, compare net checkout prices & decide whether to buy now or wait | `Agent Skill` `Decision Workflow` |
 
-#### `B · Multi-Cam Vision, Edge Linux & 3D Web`
+#### `B · On-Device macOS, MCP Bridges & Quota Tooling`
+
+| Repository | Focus & Problem Solved | Stack |
+| :--- | :--- | :--- |
+| [**`deepseek-live-caption`**](https://github.com/gengu312/deepseek-live-caption) | Native macOS real-time bilingual meeting captions & Markdown transcripts via CoreAudio Process Tap + local MLX ASR (`Cohere 2.0` / `Qwen3-ASR`) + DeepSeek, with screen-share stealth mode | `Swift` `Python` `MLX` |
+| [**`uu-bridge`**](https://github.com/gengu312/uu-bridge) | Local-only UU Remote browser controller bridge & MCP Server for human-in-the-loop AI Agent remote control with instant human takeover | `JavaScript` `MCP Server` `WebRTC` |
+| [**`magpie-agy-usage`**](https://github.com/gengu312/magpie-agy-usage) | Lightweight, read-only Magpie sidebar plugin for Antigravity (`agy`) & Codex quota visibility via official local CLI with zero credential access | `JavaScript` `Magpie Plugin` `Quota` |
+| [**`MouseChord`**](https://github.com/gengu312/MouseChord) | Cross-platform native voice-shortcut & mouse-chord utility (macOS Swift + Windows .NET 10) with auto-mute, per-app side-button nav & UU Remote passthrough | `Swift` `C# / .NET` `Cross-OS` |
+| [**`openclaw-quickconfig`**](https://github.com/gengu312/openclaw-quickconfig) | Visual local model switcher & fallback-chain manager for OpenClaw (paired with [`openclaw-status-dashboard`](https://github.com/gengu312/openclaw-status-dashboard)) | `JavaScript` `TypeScript` `Web UI` |
+
+#### `C · Edge Vision, 3D Web & Full-Stack Craft`
 
 | Repository | Focus & Problem Solved | Stack |
 | :--- | :--- | :--- |
 | [**`cross-cam-reid`**](https://github.com/gengu312/cross-cam-reid) | Dual physical camera cross-zone, cross-view object re-identification & global trajectory association MVP | `Python` `OpenCV` `YOLO + ReID` |
-| [**`rv1126b-edge-labs`**](https://github.com/gengu312/rv1126b-edge-labs) | Alientek ATK-DLRV1126B board bring-up, cross-compilation, peripheral I/O, and embedded Linux / NPU lab workbench | `C++` `ARM Linux` `RV1126B` |
+| [**`rv1126b-edge-labs`**](https://github.com/gengu312/rv1126b-edge-labs) | Alientek ATK-DLRV1126B board bring-up, cross-compilation, peripheral I/O & embedded Linux / NPU lab workbench | `C++` `ARM Linux` `RV1126B` |
 | [**`knowledge-cloud-3d`**](https://github.com/gengu312/knowledge-cloud-3d) | Interactive 3D knowledge point-cloud navigation and Q&A citation provenance visualizer in WebGL | `React` `TypeScript` `WebGL` |
 | [**`vision-hud`**](https://github.com/gengu312/vision-hud) | First-person AI smart-glasses HUD overlay demo superimposing real-time visual analysis onto uploaded media | `React` `TypeScript` `Interactive UI` |
-
-#### `C · Native Apps & Everyday Utilities`
-
-| Repository | Focus & Problem Solved | Stack |
-| :--- | :--- | :--- |
+| [**`wheel-radar`**](https://github.com/gengu312/wheel-radar) | AI-powered tool & open-source library finder for indie builders and knowledge workers before reinventing the wheel | `Next.js` `TypeScript` `AI SDK` |
 | [**`heart-stars-journal`**](https://github.com/gengu312/heart-stars-journal) | **HeartStars Journal** · Local-first healing mood journal & self-discovery native app built for HarmonyOS Next | `HarmonyOS Next` `ArkTS` |
-| [**`health-helper`**](https://github.com/gengu312/health-helper) | Offline-first personal health metrics tracker and medical report OCR mobile app | `React Native` `TypeScript` |
-| [**`shed-pet-care`**](https://github.com/gengu312/shed-pet-care) | Self-hosted personal & family pet care scheduler, feeding log, and weight trend tracker | `Next.js` `SQLite` `Self-Hosted` |
-| [**`idea-plugin-chencontrast`**](https://github.com/gengu312/idea-plugin-chencontrast) | IntelliJ IDEA Chinese-English bilingual reading & coding contrast assistant plugin | `Kotlin` `Java` `IntelliJ Platform` |
-| [**`personal-tools-web`**](https://github.com/gengu312/personal-tools-web) | Clean, zero-clutter online collection of handy everyday web utilities | `React` `TypeScript` `Vite` |
 
 <details>
-<summary><code>MORE // Expand earlier &amp; peripheral open-source archives (11 public repos)</code></summary>
+<summary><code>MORE // Expand earlier &amp; peripheral open-source archives (16 public repos)</code></summary>
 <br />
 
+- [**`openchamber-cpa-quota`**](https://github.com/gengu312/openchamber-cpa-quota) — OpenChamber extension for CPA-compatible quota APIs, multi-account status cards & guarded Codex resets
+- [**`uu-mac-paste`**](https://github.com/gengu312/uu-mac-paste) — Lightweight AutoHotkey v2 remap fixing `Ctrl+V` paste workflows in Windows-to-macOS UU Remote sessions
+- [**`shed-pet-care`**](https://github.com/gengu312/shed-pet-care) — Self-hosted personal & family pet care scheduler, feeding log & weight trend tracker (`Next.js` + `SQLite`)
+- [**`health-helper`**](https://github.com/gengu312/health-helper) — Offline-first personal health metrics tracker and medical report OCR mobile app (`React Native`)
+- [**`idea-plugin-chencontrast`**](https://github.com/gengu312/idea-plugin-chencontrast) — IntelliJ IDEA Chinese-English bilingual reading & coding contrast assistant plugin (`Kotlin`)
+- [**`personal-tools-web`**](https://github.com/gengu312/personal-tools-web) — Clean, zero-clutter online collection of handy everyday web utilities (`React` + `Vite`)
 - [**`lottery-draw`**](https://github.com/gengu312/lottery-draw) — Spring Boot + Vue multi-merchant lucky wheel lottery system
 - [**`doudian-merchant-web`**](https://github.com/gengu312/doudian-merchant-web) — Vue 3 + TypeScript + Vite merchant administration frontend
 - [**`win-desktop-tools`**](https://github.com/gengu312/win-desktop-tools) — C# Windows screen rotation (`ScreenRotator`) & desktop utility suite (`Win11Tools`)
@@ -110,21 +124,21 @@ profile:
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,nodejs,fastapi,spring,postgres,mysql,docker&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,nodejs,fastapi,spring,postgres,mysql,docker&theme=light" />
-    <img alt="Agent, Backend & Infra Stack" src="https://skillicons.dev/icons?i=py,ts,js,java,nodejs,fastapi,spring,postgres,mysql,docker&theme=light" height="44" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,swift,java,cs,nodejs,fastapi,spring,docker&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,swift,java,cs,nodejs,fastapi,spring,docker&theme=light" />
+    <img alt="Agent, On-Device & Backend Stack" src="https://skillicons.dev/icons?i=py,ts,js,swift,java,cs,nodejs,fastapi,spring,docker&theme=light" height="44" />
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=astro,react,nextjs,vue,tailwind,threejs,cpp,linux,git&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=astro,react,nextjs,vue,tailwind,threejs,cpp,linux,git&theme=light" />
-    <img alt="Frontend, 3D & Edge Stack" src="https://skillicons.dev/icons?i=astro,react,nextjs,vue,tailwind,threejs,cpp,linux,git&theme=light" height="44" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=astro,react,nextjs,vue,tailwind,threejs,postgres,sqlite,cpp,linux&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=astro,react,nextjs,vue,tailwind,threejs,postgres,sqlite,cpp,linux&theme=light" />
+    <img alt="Frontend, 3D, Storage & Edge Stack" src="https://skillicons.dev/icons?i=astro,react,nextjs,vue,tailwind,threejs,postgres,sqlite,cpp,linux&theme=light" height="44" />
   </picture>
 </p>
 
-<sub><code>EXTENDED // MCP (Model Context Protocol) · HarmonyOS Next (ArkTS) · React Native · OpenCV / YOLO+ReID · ARM Linux (RV1126B) · AutoHotkey v2</code></sub>
+<sub><code>EXTENDED // MCP (Model Context Protocol) · Agent Skills / Harness · Apple MLX &amp; CoreAudio · Remotion / FFmpeg · OpenCV / YOLO+ReID · ARM Linux (RV1126B) · HarmonyOS Next</code></sub>
 
 </div>
 
@@ -169,6 +183,7 @@ profile:
     <b>GenGu (@gengu312)</b> · Built with Editorial Geek order &amp; curiosity ·
     <a href="https://gengu312.github.io">Interactive Site</a> ·
     <a href="https://gengu312.github.io/?mode=deck">Deck View</a> ·
+    <a href="https://x.com/gengu_312">X (@gengu_312)</a> ·
     <a href="https://github.com/gengu312/gengu312/blob/main/README.zh-CN.md">简体中文</a> ·
     <a href="mailto:gzh31266@gmail.com">Email</a>
   </sub>

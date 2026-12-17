@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none" role="img" aria-labelledby="heroTitleDark heroDescDark">
-  <title id="heroTitleDark">GenGu (@gengu312) — Developer · AI Agent &amp; Full-Stack Tinkerer</title>
-  <desc id="heroDescDark">喜欢把工作流里的痛点，亲手写成趁手的小工具。01 AGENT &amp; MCP / 02 FULL-STACK WEB / 03 VISION &amp; EDGE / 04 EVERYDAY CRAFT</desc>
+  <title id="heroTitleDark">GenGu (@gengu312) — AI Agent &amp; Harness Engineer · Local-First Builder</title>
+  <desc id="heroDescDark">喜欢把工作流里的痛点，亲手写成趁手的小工具。01 AGENT &amp; HARNESS / 02 LOCAL-FIRST OS / 03 ON-DEVICE &amp; MCP / 04 EDGE &amp; FULL-STACK</desc>
 
   <defs>
     <pattern id="archGridDark" width="48" height="48" patternUnits="userSpaceOnUse">
@@ -84,12 +84,12 @@
     <text x="276" y="147" text-anchor="middle" fill="#ff4f17" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="600">@gengu312</text>
 
     <!-- Positioning Subtitle -->
-    <text x="44" y="191" fill="#b5b9c4" font-family="'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="500" letter-spacing="0.1">Developer · AI Agent &amp; Full-Stack Tinkerer</text>
+    <text x="44" y="191" fill="#b5b9c4" font-family="'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="500" letter-spacing="0.1">AI Agent &amp; Harness Engineer · Local-First Builder</text>
 
     <!-- Core Philosophy Block -->
     <rect x="44" y="213" width="3.5" height="52" rx="1.75" fill="url(#accentRuleDark)"/>
     <text x="60" y="237" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" letter-spacing="0.2">喜欢把工作流里的痛点，亲手写成趁手的小工具。</text>
-    <text x="60" y="261" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.4">Python · TypeScript · Java   //   MCP Bridges · Self-Hosted Web · Edge Vision</text>
+    <text x="60" y="261" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.4">Python · TypeScript · Swift   //   Agent Harness · Local-First OS · On-Device MLX</text>
 
     <!-- Right Blueprint Schematic Card -->
     <g>
@@ -131,40 +131,40 @@
     <g>
       <rect x="44" y="308" width="266" height="86" rx="10" fill="#101217" stroke="#f3f1eb" stroke-opacity="0.1" stroke-width="1"/>
       <rect x="44" y="308" width="266" height="2" fill="#ff4f17" fill-opacity="0.85"/>
-      <text x="60" y="331" fill="#ff4f17" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">01 AGENT &amp; MCP</text>
+      <text x="60" y="331" fill="#ff4f17" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">01 AGENT &amp; HARNESS</text>
       <text x="294" y="330" text-anchor="end" fill="#767c8c" font-family="'JetBrains Mono', monospace" font-size="12">+</text>
-      <text x="60" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">人机协同与工作流</text>
-      <text x="60" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">UU-Bridge · Quota · Skills</text>
+      <text x="60" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">Agent 技能与工程护栏</text>
+      <text x="60" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">L2-Verifier · Poteto · Replay</text>
     </g>
 
     <!-- Quadrant 02 -->
     <g>
       <rect x="326" y="308" width="266" height="86" rx="10" fill="#101217" stroke="#f3f1eb" stroke-opacity="0.1" stroke-width="1"/>
       <rect x="326" y="308" width="266" height="2" fill="#ff4f17" fill-opacity="0.55"/>
-      <text x="342" y="331" fill="#ff4f17" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">02 FULL-STACK WEB</text>
+      <text x="342" y="331" fill="#ff4f17" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">02 LOCAL-FIRST OS</text>
       <text x="576" y="330" text-anchor="end" fill="#767c8c" font-family="'JetBrains Mono', monospace" font-size="12">+</text>
-      <text x="342" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">全栈与自托管应用</text>
-      <text x="342" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">FastAPI · Spring · Astro/React</text>
+      <text x="342" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">本地记忆与知识管道</text>
+      <text x="342" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">LifeOS · StashZero · Video</text>
     </g>
 
     <!-- Quadrant 03 -->
     <g>
       <rect x="608" y="308" width="266" height="86" rx="10" fill="#101217" stroke="#f3f1eb" stroke-opacity="0.1" stroke-width="1"/>
       <rect x="608" y="308" width="266" height="2" fill="#10b981" fill-opacity="0.85"/>
-      <text x="624" y="331" fill="#10b981" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">03 VISION &amp; EDGE</text>
+      <text x="624" y="331" fill="#10b981" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">03 ON-DEVICE &amp; MCP</text>
       <text x="858" y="330" text-anchor="end" fill="#767c8c" font-family="'JetBrains Mono', monospace" font-size="12">+</text>
-      <text x="624" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">视觉与板端硬件实验</text>
-      <text x="624" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">YOLO+ReID · RV1126B · WebGL</text>
+      <text x="624" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">端侧多模态与远程桥接</text>
+      <text x="624" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">MLX ASR · UU-Bridge · Quota</text>
     </g>
 
     <!-- Quadrant 04 -->
     <g>
       <rect x="890" y="308" width="266" height="86" rx="10" fill="#101217" stroke="#f3f1eb" stroke-opacity="0.1" stroke-width="1"/>
       <rect x="890" y="308" width="266" height="2" fill="#10b981" fill-opacity="0.55"/>
-      <text x="906" y="331" fill="#10b981" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">04 EVERYDAY CRAFT</text>
+      <text x="906" y="331" fill="#10b981" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">04 EDGE &amp; FULL-STACK</text>
       <text x="1140" y="330" text-anchor="end" fill="#767c8c" font-family="'JetBrains Mono', monospace" font-size="12">+</text>
-      <text x="906" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">跨端与桌面效率小品</text>
-      <text x="906" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">HarmonyOS · RN · IDEA Plugin</text>
+      <text x="906" y="356" fill="#f3f1eb" font-family="'Bricolage Grotesque', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700">边缘视觉与全栈作品</text>
+      <text x="906" y="378" fill="#767c8c" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">YOLO+ReID · RV1126B · WebGL</text>
     </g>
   </g>
 

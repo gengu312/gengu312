@@ -36,6 +36,7 @@ LANG_PALETTE = {
     "C++": "#8b5cf6",
     "C": "#64748b",
     "C#": "#6366f1",
+    "Swift": "#f05138",
     "AutoHotkey": "#22c55e",
     "Go": "#06b6d4",
 }
