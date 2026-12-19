@@ -1,8 +1,8 @@
 [English](./README.md) · [简体中文](./README.zh-CN.md)
 
-# Ziheng Guo · Ethan
+# EthanGuo
 
-AI Agent Engineer working in Forward Deployed Engineering (FDE), based in **Ningbo, China** (`@gengu312`).
+AI Agent Engineer working in Forward Deployed Engineering (FDE) at [NOXDI](https://www.noxdi.ai/), based in **Ningbo, China** (GitHub `@gengu312`).
 
 **[Personal site](https://gengu312.github.io/?lang=en)** · Engineering notes, meetup slides, selected projects, and contact details
 

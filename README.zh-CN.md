@@ -1,8 +1,8 @@
 [English](./README.md) · [简体中文](./README.zh-CN.md)
 
-# Ziheng Guo · Ethan
+# EthanGuo
 
-常驻**中国·宁波**的 AI Agent 工程师，专注一线落地（FDE，`@gengu312`）。
+常驻**中国·宁波**的 AI Agent 工程师，专注一线落地（FDE），目前在 [NOXDI](https://www.noxdi.ai/) 任职（GitHub `@gengu312`）。
 
 **[个人主页](https://gengu312.github.io/)** · 工程笔记、Meetup 演示稿、精选作品与联系方式
 
