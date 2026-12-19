@@ -2,11 +2,11 @@
 
 # Ziheng Guo · Ethan
 
-AI Agent Engineer & Forward Deployed Engineering (FDE) practitioner based in **Ningbo, China** (`@gengu312`).
+AI Agent Engineer working in Forward Deployed Engineering (FDE), based in **Ningbo, China** (`@gengu312`).
 
 **[Personal site](https://gengu312.github.io/?lang=en)** · Engineering notes, meetup slides, selected projects, and contact details
 
-I build AI agents for manufacturing and trade and maintain local-first open-source tools. I’m happy to compare workflows or collaborate on small projects.
+I build AI agents for manufacturing and trade teams and maintain local-first open-source tools. I’m always glad to talk about Agent engineering, open source, or new ideas — feel free to reach out.
 
 ### Focus
 
@@ -31,6 +31,6 @@ I build AI agents for manufacturing and trade and maintain local-first open-sour
 ### Links
 
 - **Website**: [gengu312.github.io](https://gengu312.github.io/?lang=en)
-- **X**: [@gengu_312](https://x.com/gengu_312)
+- **X**: [@EthanGuo312](https://x.com/EthanGuo312)
 - **Email**: [gzh31266@gmail.com](mailto:gzh31266@gmail.com)
-- **Enterprise AI deployment**: I can introduce you to my team at [NOXDI](https://www.noxdi.ai/).
+- **Enterprise AI deployment**: I work at [NOXDI](https://www.noxdi.ai/), where the team helps companies put AI agents into production. If you’re exploring something similar, feel free to reach out.

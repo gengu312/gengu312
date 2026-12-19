@@ -2,11 +2,11 @@
 
 # Ziheng Guo · Ethan
 
-常驻**中国·宁波**的 AI Agent 工程与一线落地实践者（FDE，`@gengu312`）。
+常驻**中国·宁波**的 AI Agent 工程师，专注一线落地（FDE，`@gengu312`）。
 
 **[个人主页](https://gengu312.github.io/)** · 工程笔记、Meetup 演示稿、精选作品与联系方式
 
-我做制造与外贸方向的 AI Agent 工程，也维护 Local-First 开源工具。欢迎交流工作流，或一起做小项目。
+我在宁波做制造与外贸方向的 AI Agent 工程，也维护 Local-First 开源工具。欢迎交流 Agent 工程与工作流，也乐于探讨开源协作或新的想法。
 
 ### 工程方向
 
@@ -31,6 +31,6 @@
 ### 联系方式
 
 - **个人主页**：[gengu312.github.io](https://gengu312.github.io)
-- **X**：[@gengu_312](https://x.com/gengu_312)
+- **X**：[@EthanGuo312](https://x.com/EthanGuo312)
 - **Email**：[gzh31266@gmail.com](mailto:gzh31266@gmail.com)
-- **企业 AI 落地合作**：我可以引荐所在团队 [NOXDI](https://www.noxdi.ai/)。
+- **企业 AI 落地**：我目前在 [NOXDI](https://www.noxdi.ai/) 任职，团队专注把 AI Agent 真正用到企业业务中。如果你也在探索相关方向，欢迎联系我。
