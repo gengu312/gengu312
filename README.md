@@ -4,14 +4,14 @@
 
 AI Agent Engineer & Forward Deployed Engineering (FDE) practitioner based in **Ningbo, China** (`@gengu312`).
 
-I work on frontline AI Agent deployment for manufacturing and foreign trade workflows — focusing on deterministic engineering harnesses, fail-closed write boundaries, and local-first tools that operate reliably in real operations.
+**[Personal site](https://gengu312.github.io/?lang=en)** · Engineering notes, meetup slides, selected projects, and contact details
 
-Currently doing enterprise AI Agent / FDE engineering at [NOXDI](https://www.noxdi.ai/). For enterprise collaboration, I'm happy to introduce you to the team.
+I build AI agents for manufacturing and trade and maintain local-first open-source tools. I’m happy to compare workflows or collaborate on small projects.
 
 ### Focus
 
 - **Frontline Enterprise AI Deployment (FDE)**: on-site workflow discovery, rapid PoC validation, and production integration across manufacturing, trade, and operational systems.
-- **Deterministic Harnesses & Guardrails**: sinking arithmetic and rigid business rules into 0-token scripts, enforcing code-level fail-closed two-phase writes, and applying tiered independent verification with hard 2-round fuses.
+- **Engineering guardrails**: I use scripts for pricing, require confirmation before writing orders, and independently review high-risk changes. After two unsuccessful rounds, I hand the decision to a person.
 - **Local-First Tools & Open Source**: building zero-lock-in Markdown context systems, deterministic CLIs, and native utilities. Always happy to exchange notes on Agent engineering and open-source work.
 
 ### Selected Repositories
@@ -26,10 +26,11 @@ Currently doing enterprise AI Agent / FDE engineering at [NOXDI](https://www.nox
 
 ### Recent Note
 
-- [**From Local-First to Cloud-Resident: 3 Harness Rules for Production AI Agents**](https://gengu312.github.io/notes/three-harness-rules/?lang=en) — notes from Grok Bot Meetup Ningbo (2026-12-20).
+- [**From Local-First to Cloud-Resident: 3 Harness Principles for Frontline AI Agents in Manufacturing & Trade**](https://gengu312.github.io/notes/three-harness-rules/?lang=en) — notes for Grok Bot Meetup Ningbo (2026-12-20).
 
 ### Links
 
 - **Website**: [gengu312.github.io](https://gengu312.github.io/?lang=en)
 - **X**: [@gengu_312](https://x.com/gengu_312)
 - **Email**: [gzh31266@gmail.com](mailto:gzh31266@gmail.com)
+- **Enterprise AI deployment**: I can introduce you to my team at [NOXDI](https://www.noxdi.ai/).

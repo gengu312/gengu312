@@ -4,14 +4,14 @@
 
 常驻**中国·宁波**的 AI Agent 工程与一线落地实践者（FDE，`@gengu312`）。
 
-专注制造与外贸等真实业务场景的 AI Agent 一线落地，长期实践确定性 Harness 护栏、代码级 Fail-Closed 审批边界与本地优先（Local-First）工具开发，致力于把 AI 系统稳妥推进到真实交付中。
+**[个人主页](https://gengu312.github.io/)** · 工程笔记、Meetup 演示稿、精选作品与联系方式
 
-目前在 [NOXDI](https://www.noxdi.ai/) 从事企业 AI Agent / FDE 工程；如有企业合作需求，欢迎联系，我可以帮忙引荐团队。
+我做制造与外贸方向的 AI Agent 工程，也维护 Local-First 开源工具。欢迎交流工作流，或一起做小项目。
 
 ### 工程方向
 
 - **企业一线 AI Agent 落地（FDE 模式）**：面向大/中/小企业真实业务流程，覆盖现场业务诊断、PoC 验证、系统集成与上线交付。
-- **确定性 Harness 与工程护栏**：将高频算术与刚性业务规则下沉为 0-Token 确定性脚本，为高危写回建立代码级 Fail-Closed 两段式门禁，配合分层独立验收与硬 2 轮熔断机制。
+- **工程护栏**：用脚本计算报价，写入订单前先预览、再确认。对高风险改动，我会独立验收，两轮未通过就交给人判断。
 - **Local-First 工具与开源**：构建零锁定的纯 Markdown 个人上下文体系、确定性 CLI 与端侧原生工具。欢迎围绕 Agent 工程与开源作品做技术交流。
 
 ### 核心公开仓库
@@ -26,10 +26,11 @@
 
 ### 近期工程笔记
 
-- [**《从本地优先到云端常驻：把 AI Agent 放进制造与外贸一线的 3 条 Harness 铁律》**](https://gengu312.github.io/notes/three-harness-rules/?lang=zh) — Grok Bot Meetup Ningbo 现场分享整理版（2026-12-20）。
+- [**《从本地优先到云端常驻：把 AI Agent 放进制造与外贸一线的 3 条 Harness 原则》**](https://gengu312.github.io/notes/three-harness-rules/?lang=zh) — Grok Bot Meetup Ningbo 工程笔记（2026-12-20）。
 
 ### 联系方式
 
 - **个人主页**：[gengu312.github.io](https://gengu312.github.io)
 - **X**：[@gengu_312](https://x.com/gengu_312)
 - **Email**：[gzh31266@gmail.com](mailto:gzh31266@gmail.com)
+- **企业 AI 落地合作**：我可以引荐所在团队 [NOXDI](https://www.noxdi.ai/)。
