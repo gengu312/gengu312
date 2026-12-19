@@ -6,11 +6,13 @@ AI Agent Engineer & Forward Deployed Engineering (FDE) practitioner based in **N
 
 I work on frontline AI Agent deployment for manufacturing and foreign trade workflows — focusing on deterministic engineering harnesses, fail-closed write boundaries, and local-first tools that operate reliably in real operations.
 
-### Focus & Open to Collaborations
+Currently doing enterprise AI Agent / FDE engineering at [NOXDI](https://www.noxdi.ai/). For enterprise collaboration, I'm happy to introduce you to the team.
+
+### Focus
 
 - **Frontline Enterprise AI Deployment (FDE)**: on-site workflow discovery, rapid PoC validation, and production integration across manufacturing, trade, and operational systems.
 - **Deterministic Harnesses & Guardrails**: sinking arithmetic and rigid business rules into 0-token scripts, enforcing code-level fail-closed two-phase writes, and applying tiered independent verification with hard 2-round fuses.
-- **Local-First Tools & Engineering Collaboration**: building zero-lock-in Markdown context systems, deterministic CLIs, and native utilities. Open to enterprise AI delivery discussions as well as selective lightweight engineering collaborations and technical advisory.
+- **Local-First Tools & Open Source**: building zero-lock-in Markdown context systems, deterministic CLIs, and native utilities. Always happy to exchange notes on Agent engineering and open-source work.
 
 ### Selected Repositories
 
